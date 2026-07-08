@@ -1,0 +1,16 @@
+{
+  "defaultAccount": "your-account",
+  "accounts": {
+    "your-account": {
+      "from": "you@example.com",
+      "username": "you@example.com",
+      "smtpHost": "smtp.example.com",
+      "smtpPort": 587,
+      "enableSsl": true,
+      "imapHost": "imap.example.com",
+      "imapPort": 993,
+      "sentFolder": "Sent",
+      "password": "YOUR_PASSWORD_HERE"
+    }
+  }
+}

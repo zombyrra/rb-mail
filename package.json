@@ -1,0 +1,20 @@
+{
+  "name": "rb-mail-cli",
+  "version": "1.1.0",
+  "description": "Simple multi-account email CLI for sending, testing, and managing sender accounts.",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "rbmail": "./rbmail.mjs"
+  },
+  "scripts": {
+    "start": "node rbmail.mjs",
+    "start:legacy": "node rbmail.mjs",
+    "test:help": "node rbmail.mjs --help"
+  },
+  "dependencies": {
+    "@primno/dpapi": "^2.0.1",
+    "imapflow": "^1.4.3",
+    "nodemailer": "^9.0.1"
+  }
+}
